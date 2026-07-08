@@ -34,3 +34,6 @@ Desktop.ini
 # Excel temp files
 ~$*.xlsx
 ~$*.xls
+
+# Downloaded datasets (torchvision)
+data/MNIST/
